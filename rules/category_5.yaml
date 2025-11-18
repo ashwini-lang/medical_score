@@ -1,0 +1,60 @@
+category_name: Cardiac Conditions
+description: Rule-based severity classification for heart-related diseases.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: moderate
+    description: Default classification for heart related issue.
+
+rules:
+
+  # ------------------ SEVERE ------------------
+  - name: Severe CHF (Congestive Heart Failure)
+    severity: severe
+    description: "Severe CHF with breathlessness or fatigue even at rest."
+    conditions:
+      any:
+        - chf: "severe"
+        - symptoms: ["breathlessness_at_rest", "fatigue_at_rest"]
+
+  - name: Severe CAD with Recent MI
+    severity: severe
+    description: "Coronary artery disease with a myocardial infarction within the last 1 year."
+    conditions:
+      all:
+        - cad: true
+        - recent_mi: "<= 1_year"
+
+  - name: Severe Arrhythmia Requiring Device
+    severity: severe
+    description: "Severe arrhythmias requiring medical devices such as a pacemaker or ICD."
+    conditions:
+      any:
+        - arrhythmia: "severe"
+        - device: ["pacemaker", "icd"]
+
+  - name: Severe Valvular Heart Disease
+    severity: severe
+    description: "Severe valvular disease with significant obstruction or regurgitation that may require surgery."
+    conditions:
+      any:
+        - valvular_disease: "severe"
+        - surgery_required: true
+
+  # ------------------ MODERATE ------------------
+  - name: Moderate Stable Heart Disease (Post MI >1 year)
+    severity: moderate
+    description: "Stable heart disease with myocardial infarction more than 1 year ago and no symptoms at rest."
+    conditions:
+      all:
+        - history_mi: "> 1_year"
+        - chest_pain_at_rest: false
+
+  - name: Moderate Stroke With Mild Deficit
+    severity: moderate
+    description: "Stroke survivor with mild weakness but independent in daily activities."
+    conditions:
+      all:
+        - stroke_history: true
+        - deficit: "mild"

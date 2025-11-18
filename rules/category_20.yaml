@@ -1,0 +1,38 @@
+category_name: Pregnancy Conditions
+description: Rule-based severity classification for pregnancy-related conditions.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: mild
+    description: Default classification for normal pregnancy.
+
+rules:
+
+  # ------------------ SEVERE ------------------
+  - name: Pregnancy With Preeclampsia or Heart Failure
+    severity: severe
+    description: "Pregnancy complicated by preeclampsia or maternal heart failure."
+    conditions:
+      any:
+        - preeclampsia: true
+        - maternal_heart_failure: true
+
+  # ------------------ MODERATE ------------------
+  - name: Pregnancy With Controlled GDM or Mild Conditions
+    severity: moderate
+    description: "Pregnancy with controlled gestational diabetes, mild anemia, or hypothyroidism."
+    conditions:
+      any:
+        - gdm_controlled: true
+        - anemia: "mild"
+        - hypothyroidism: true
+
+  # ------------------ MILD ------------------
+  - name: Normal Pregnancy (1st or 2nd Trimester)
+    severity: mild
+    description: "Uncomplicated pregnancy in the first or second trimester with normal scans and routine follow-up."
+    conditions:
+      all:
+        - trimester: ["1", "2"]
+        - scan_normal: true

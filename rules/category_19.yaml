@@ -1,0 +1,29 @@
+category_name: Thyroid Disorders
+description: Rule-based severity classification for thyroid-related conditions.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: mild
+    description: Default classification for well-controlled thyroid disorder.
+
+rules:
+
+  # ------------------ MODERATE ------------------
+  - name: Uncontrolled Thyroid Disorder
+    severity: moderate
+    description: "Uncontrolled thyroid function causing tiredness, weight changes, swelling, or abnormal hormone levels despite medication."
+    conditions:
+      any:
+        - thyroid_status: "uncontrolled"
+        - hormone_levels: "abnormal"
+        - symptoms: ["tiredness", "weight_change", "swelling"]
+
+  # ------------------ MILD ------------------
+  - name: Well-Controlled Thyroid Disorder
+    severity: mild
+    description: "Well-controlled thyroid disorder with regular medication and no symptoms."
+    conditions:
+      all:
+        - thyroid_status: "controlled"
+        - symptoms: "none"

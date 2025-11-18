@@ -1,0 +1,27 @@
+category_name: Skin Problems and Biopsies
+description: Rule-based severity classification for chronic skin disorders and biopsy-related evaluations.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: moderate
+    description: Default classification for skin problem or biopsy-related issue.
+
+rules:
+
+  # ------------------ MODERATE ------------------
+  - name: Chronic or Recurrent Skin Disorders
+    severity: moderate
+    description: "Chronic or recurrent skin issues such as eczema, psoriasis, dermatitis, or non-healing ulcers."
+    conditions:
+      any:
+        - skin_condition: ["eczema", "psoriasis", "dermatitis"]
+        - non_healing_ulcer: true
+
+  - name: History of Skin Biopsy
+    severity: moderate
+    description: "History of biopsy for evaluation of malignancy or chronic infection."
+    conditions:
+      any:
+        - skin_biopsy: true
+        - biopsy_for: ["malignancy", "chronic_infection"]

@@ -1,0 +1,20 @@
+category_name: Joint and Cartilage Disorders
+description: Rule-based severity classification for chronic or degenerative joint and cartilage conditions.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: moderate
+    description: Default classification for joint or cartilage disorder.
+
+rules:
+
+  # ------------------ MODERATE ------------------
+  - name: Chronic or Degenerative Joint/Cartilage Disorder
+    severity: moderate
+    description: "Chronic or degenerative joint conditions such as osteoarthritis, early rheumatoid arthritis, or cartilage degeneration causing pain or stiffness but manageable with treatment."
+    conditions:
+      any:
+        - joint_disorder: ["osteoarthritis", "early_ra", "cartilage_degeneration"]
+        - chronic_joint_pain: true
+        - limited_mobility: true

@@ -1,0 +1,974 @@
+{
+  "312": {
+    "proposer_id": 312,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Type 2 Diabetes.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Hypertension.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "hypertension",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      }
+    ],
+    "final_total_score": 40
+  },
+  "313": {
+    "proposer_id": 313,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for controlled cholesterol.",
+        "severity_rule": "fallback",
+        "chronic_score": 7,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 7
+          }
+        ]
+      }
+    ],
+    "final_total_score": 33
+  },
+  "314": {
+    "proposer_id": 314,
+    "rows": [
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for heart related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "hyperlipidemia",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      }
+    ],
+    "final_total_score": 31
+  },
+  "315": {
+    "proposer_id": 315,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for respiratory problem.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      }
+    ],
+    "final_total_score": 32
+  },
+  "316": {
+    "proposer_id": 316,
+    "rows": [
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for renal/kidney disorder.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for surgery-related condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 23
+  },
+  "317": {
+    "proposer_id": 317,
+    "rows": [
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for neurological or psychiatric condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 26
+  },
+  "318": {
+    "proposer_id": 318,
+    "rows": [
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for psychiatric or mental disability related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      }
+    ],
+    "final_total_score": 32
+  },
+  "319": {
+    "proposer_id": 319,
+    "rows": [
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for surgery-related condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for past hospitalization or accident history.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 23
+  },
+  "320": {
+    "proposer_id": 320,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 26
+  },
+  "415": {
+    "proposer_id": 415,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Type 2 Diabetes.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for controlled cholesterol.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for psychiatric or mental disability related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for joint or cartilage disorder.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for well-controlled thyroid disorder.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for surgery-related condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 61
+  },
+  "416": {
+    "proposer_id": 416,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Type 2 Diabetes.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Hypertension.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for controlled cholesterol.",
+        "severity_rule": "fallback",
+        "chronic_score": 7,
+        "chronic_breakdown": [
+          {
+            "name": "hypertension",
+            "severity": "mild",
+            "condition_total": 7
+          }
+        ]
+      },
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for psychiatric or mental disability related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "hypertension",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for well-controlled thyroid disorder.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for surgery-related condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 53
+  },
+  "417": {
+    "proposer_id": 417,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Hypertension.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for respiratory problem.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for psychiatric or mental disability related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 7,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 7
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for well-controlled thyroid disorder.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "asthma",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for surgery-related condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 58
+  },
+  "418": {
+    "proposer_id": 418,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Hypertension.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for controlled cholesterol.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for neurological or psychiatric condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 7,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 7
+          }
+        ]
+      },
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for psychiatric or mental disability related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 7,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 7
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for surgery-related condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 44
+  },
+  "486": {
+    "proposer_id": 486,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Type 2 Diabetes.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Hypertension.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "diabetes",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for controlled cholesterol.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for surgery-related condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for past hospitalization or accident history.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 55
+  },
+  "487": {
+    "proposer_id": 487,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Hypertension.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for heart related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for surgery-related condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "hyperlipidemia",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 53
+  },
+  "488": {
+    "proposer_id": 488,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Hypertension.",
+        "severity_rule": "fallback",
+        "chronic_score": 7,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 7
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for respiratory problem.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "asthma",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Gastrointestinal / Liver / Transplant Disorders related issues.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 41
+  },
+  "489": {
+    "proposer_id": 489,
+    "rows": [
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for neurological or psychiatric condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for psychiatric or mental disability related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      }
+    ],
+    "final_total_score": 42
+  },
+  "491": {
+    "proposer_id": 491,
+    "rows": [
+      {
+        "severity": "moderate",
+        "severity_description": "Requires ≥2 drugs or early complications with HbA1c > 7%.",
+        "severity_rule": "Moderate Type 2 Diabetes",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Hypertension.",
+        "severity_rule": "fallback",
+        "chronic_score": 7,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 7
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for eye-related disorder.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 39
+  },
+  "492": {
+    "proposer_id": 492,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Hypertension.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "hyperlipidemia",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for controlled cholesterol.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "hyperlipidemia",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for heart related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "hyperlipidemia",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 49
+  },
+  "493": {
+    "proposer_id": 493,
+    "rows": [
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for neurological or psychiatric condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "severe",
+        "severity_description": "Default classification for psychiatric or mental disability related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 8,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 8
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for skin problem or biopsy-related issue.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 42
+  },
+  "494": {
+    "proposer_id": 494,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for Hypertension.",
+        "severity_rule": "fallback",
+        "chronic_score": 6,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 6
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for respiratory problem.",
+        "severity_rule": "fallback",
+        "chronic_score": 7,
+        "chronic_breakdown": [
+          {
+            "name": "asthma",
+            "severity": "mild",
+            "condition_total": 7
+          }
+        ]
+      },
+      {
+        "severity": "mild",
+        "severity_description": "fallback for category 29",
+        "severity_rule": "fallback",
+        "chronic_score": 7,
+        "chronic_breakdown": [
+          {
+            "name": "asthma",
+            "severity": "mild",
+            "condition_total": 7
+          }
+        ]
+      }
+    ],
+    "final_total_score": 46
+  },
+  "495": {
+    "proposer_id": 495,
+    "rows": [
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for joint or cartilage disorder.",
+        "severity_rule": "fallback",
+        "chronic_score": 7,
+        "chronic_breakdown": [
+          {
+            "name": "on_medication",
+            "severity": "mild",
+            "condition_total": 7
+          }
+        ]
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for surgery-related condition.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      },
+      {
+        "severity": "moderate",
+        "severity_description": "Default classification for past hospitalization or accident history.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 30
+  },
+  "576": {
+    "proposer_id": 576,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for respiratory problem.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 26
+  },
+  "587": {
+    "proposer_id": 587,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for respiratory problem.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 26
+  },
+  "589": {
+    "proposer_id": 589,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for respiratory problem.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 26
+  },
+  "590": {
+    "proposer_id": 590,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for respiratory problem.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 26
+  },
+  "591": {
+    "proposer_id": 591,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for respiratory problem.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 26
+  },
+  "593": {
+    "proposer_id": 593,
+    "rows": [
+      {
+        "severity": "mild",
+        "severity_description": "Default classification for respiratory problem.",
+        "severity_rule": "fallback",
+        "chronic_score": 0,
+        "chronic_breakdown": []
+      }
+    ],
+    "final_total_score": 26
+  }
+}

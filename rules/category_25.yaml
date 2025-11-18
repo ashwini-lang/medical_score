@@ -1,0 +1,28 @@
+category_name: Past Hospitalization and Accident History
+description: Rule-based severity classification for previous hospitalizations and past accidents with recovery or minor effects.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: moderate
+    description: Default classification for past hospitalization or accident history.
+
+rules:
+
+  # ------------------ MODERATE ------------------
+  - name: Past Hospitalization (Recovered)
+    severity: moderate
+    description: "Previously hospitalized due to infection or trauma, now fully recovered and living normally."
+    conditions:
+      all:
+        - past_hospitalization: true
+        - current_status: "recovered"
+
+  - name: Accident History (Recovered or Minor Residual Effects)
+    severity: moderate
+    description: "History of accident, fracture, or trauma with full recovery or minor residual effects requiring minimal follow-up."
+    conditions:
+      any:
+        - accident_history: true
+        - fractures_history: true
+        - residual_effects: ["minor", "minimal"]

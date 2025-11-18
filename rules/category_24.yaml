@@ -1,0 +1,29 @@
+category_name: Surgery History and Pending Operations
+description: Rule-based severity classification for past major surgeries and pending/ongoing surgical cases.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: moderate
+    description: Default classification for surgery-related condition.
+
+rules:
+
+  # ------------------ MODERATE ------------------
+  - name: History of Major Surgery (Well Recovered)
+    severity: moderate
+    description: "Major surgeries such as knee replacement or appendix removal, with full recovery and no current complications."
+    conditions:
+      any:
+        - major_surgery_history: true
+        - surgery_type: ["knee_replacement", "appendix_removal"]
+        - fully_recovered: true
+
+  - name: Pending or Ongoing Surgery
+    severity: moderate
+    description: "Awaiting planned surgery or in recovery phase after recent operation; moderate risk due to anesthesia or post-op complications."
+    conditions:
+      any:
+        - surgery_pending: true
+        - surgery_ongoing: true
+        - postoperative_recovery: true

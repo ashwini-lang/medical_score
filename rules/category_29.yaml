@@ -1,0 +1,20 @@
+category_name: Recreational Drugs and Substance Use
+description: Rule-based severity classification for occasional or habitual recreational drug or alcohol use without major organ damage.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: moderate
+    description: Default classification for recreational drug or substance use.
+
+rules:
+
+  # ------------------ MODERATE ------------------
+  - name: Recreational Drug or Alcohol Use (Without Organ Damage)
+    severity: moderate
+    description: "Occasional or habitual use of alcohol, cannabis, or other recreational substances without dependence or major organ dysfunction."
+    conditions:
+      any:
+        - substance_use: ["alcohol", "cannabis", "recreational_drugs"]
+        - use_pattern: ["occasional", "habitual"]
+        - organ_damage: false

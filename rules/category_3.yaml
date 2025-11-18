@@ -1,0 +1,21 @@
+category_name: Hyperlipidemia
+description: Rule-based classification for Hyperlipidemia.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: mild
+    description: Default classification for controlled cholesterol.
+
+rules:
+
+  # ------------------ MILD ------------------
+  - name: Mild Hyperlipidemia
+    severity: mild
+    description: "Cholesterol controlled with diet or medication."
+    conditions:
+      any:
+        - ldl: "<= 130"
+        - hdl: ">= 40"
+        - triglycerides: "<= 150"
+        - control_status: "controlled"

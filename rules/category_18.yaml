@@ -1,0 +1,48 @@
+category_name: Eye-Related Disorders
+description: Rule-based severity classification for chronic, correctable, and manageable eye conditions.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: moderate
+    description: Default classification for eye-related disorder.
+
+rules:
+
+  # ------------------ MODERATE ------------------
+  - name: Chronic or Correctable Eye Disorders
+    severity: moderate
+    description: "Chronic or correctable conditions such as myopia, hyperopia, astigmatism, presbyopia, cataract, controlled glaucoma, or early diabetic retinopathy."
+    conditions:
+      any:
+        - eye_condition: ["myopia", "hyperopia", "astigmatism", "presbyopia"]
+        - cataract: ["operated", "under_treatment"]
+        - glaucoma: "controlled"
+        - diabetic_retinopathy: "early"
+
+  - name: Sensitivity to Light or Glare
+    severity: moderate
+    description: "Photophobia or visual discomfort due to cataract, dry eyes, migraine, or related causes."
+    conditions:
+      any:
+        - photophobia: true
+        - glare_sensitivity: true
+        - dry_eyes: true
+        - mild_migraine: true
+
+  - name: Blurring of Vision
+    severity: moderate
+    description: "Blurring of vision caused by refractive errors, early cataract, controlled diabetes, or mild ocular conditions."
+    conditions:
+      any:
+        - blurred_vision: true
+        - refractive_error: true
+        - cataract: "early"
+        - diabetes_controlled: true
+
+  - name: Recent Eye Checkup
+    severity: moderate
+    description: "Individual underwent recent eye exam for monitoring or preventive screening."
+    conditions:
+      any:
+        - recent_eye_checkup: true

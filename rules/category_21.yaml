@@ -1,0 +1,20 @@
+category_name: Genetic Disorders
+description: Rule-based severity classification for inherited genetic conditions.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: severe
+    description: Default classification for genetic disorder.
+
+rules:
+
+  # ------------------ SEVERE ------------------
+  - name: Severe Genetic Disorders
+    severity: severe
+    description: "Chronic inherited disorders such as thalassemia major, cystic fibrosis, or muscular dystrophy that may cause organ damage, disability, or require lifelong treatment."
+    conditions:
+      any:
+        - genetic_disorder: ["thalassemia_major", "cystic_fibrosis", "muscular_dystrophy"]
+        - organ_damage: true
+        - lifelong_treatment: true

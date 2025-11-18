@@ -1,0 +1,29 @@
+category_name: Seizure Disorder
+description: Rule-based severity classification for seizure and epilepsy conditions.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: moderate
+    description: Default classification for seizure disorder.
+
+rules:
+
+  # ------------------ SEVERE ------------------
+  - name: Severe Uncontrolled Epilepsy
+    severity: severe
+    description: "Uncontrolled epilepsy with repetitive fits, not responding to medication."
+    conditions:
+      any:
+        - uncontrolled_fits: true
+        - fit_frequency: "high"
+        - complications: ["dangerous", "status_epilepticus"]
+
+  # ------------------ MODERATE ------------------
+  - name: Moderate Controlled Seizure Disorder
+    severity: moderate
+    description: "Seizure disorder controlled with medicines and no recent fits."
+    conditions:
+      all:
+        - on_medication: true
+        - recent_fits: "none"

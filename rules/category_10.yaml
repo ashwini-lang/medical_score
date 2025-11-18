@@ -1,0 +1,35 @@
+category_name: Renal and Kidney Disorders
+description: Rule-based severity classification for kidney-related diseases.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: moderate
+    description: Default classification for renal/kidney disorder.
+
+rules:
+
+  # ------------------ SEVERE ------------------
+  - name: NSAID-Induced Acute Kidney Injury (AKI)
+    severity: severe
+    description: "AKI due to NSAIDs causing renal hypoperfusion or tubular injury; risk of recurrence or CKD."
+    conditions:
+      any:
+        - aki: true
+        - nsaid_induced_aki: true
+
+  - name: CKD Stage 4–5 or Dialysis
+    severity: severe
+    description: "Advanced CKD stage 4–5 or patient currently on dialysis."
+    conditions:
+      any:
+        - ckd_stage: ["4", "5"]
+        - dialysis: true
+
+  # ------------------ MODERATE ------------------
+  - name: CKD Stage 1–3
+    severity: moderate
+    description: "Early to moderate chronic kidney disease."
+    conditions:
+      any:
+        - ckd_stage: ["1", "2", "3"]

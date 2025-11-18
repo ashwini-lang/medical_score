@@ -1,0 +1,20 @@
+category_name: HIV / AIDS
+description: Rule-based severity classification for HIV and AIDS-related conditions.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: severe
+    description: Default classification for HIV/AIDS-related condition.
+
+rules:
+
+  # ------------------ SEVERE ------------------
+  - name: HIV/AIDS With Infections
+    severity: severe
+    description: "HIV/AIDS with serious infections indicating significant immune suppression."
+    conditions:
+      any:
+        - hiv_positive: true
+        - aids: true
+        - opportunistic_infections: true

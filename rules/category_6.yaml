@@ -1,0 +1,7 @@
+#placeholder 
+options:
+  fallback:
+    severity: mild
+    description: "fallback for category 29"
+
+rules: []

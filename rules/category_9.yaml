@@ -1,0 +1,48 @@
+category_name: Gastrointestinal, Liver, and Transplant Disorders
+description: Rule-based severity classification for GI, liver, and transplant-related conditions.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: mild
+    description: Default classification for Gastrointestinal / Liver / Transplant Disorders related issues.
+
+rules:
+
+  # ------------------ SEVERE ------------------
+  - name: Organ Transplant (Renal/Liver/Heart/Lung)
+    severity: severe
+    description: "Living with kidney, liver, heart, or lung transplant requiring lifelong medications."
+    conditions:
+      any:
+        - transplant: ["renal", "liver", "heart", "lung"]
+        - organ_transplant: true
+
+  - name: Cirrhosis With Complications
+    severity: severe
+    description: "Cirrhosis with complications such as ascites, variceal bleeding, or hepatic encephalopathy."
+    conditions:
+      any:
+        - cirrhosis: "complicated"
+        - ascites: true
+        - variceal_bleeding: true
+        - hepatic_encephalopathy: true
+
+  # ------------------ MODERATE ------------------
+  - name: Chronic Liver Disease (Non-Cirrhotic)
+    severity: moderate
+    description: "Chronic liver disease without cirrhosis or major complications."
+    conditions:
+      all:
+        - chronic_liver_disease: true
+        - cirrhosis: false
+
+  # ------------------ MILD ------------------
+  - name: Mild Gastritis or GERD
+    severity: mild
+    description: "Gastritis or GERD controlled with diet or medication."
+    conditions:
+      any:
+        - gastritis: true
+        - gerd: true
+        - symptoms: ["burning", "stomach_upset"]

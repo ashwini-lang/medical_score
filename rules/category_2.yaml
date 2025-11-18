@@ -1,0 +1,30 @@
+category_name: Hypertension
+description: Rule-based severity classification for Hypertension.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: mild
+    description: Default classification for Hypertension.
+
+rules:
+
+  # ------------------ MILD ------------------
+  - name: Mild Controlled Hypertension
+    severity: mild
+    description: "Controlled BP (~120/80) on a single oral drug with no organ damage."
+    conditions:
+      all:
+        - num_drugs: "<= 1"
+        - complications: "none"
+        - systolic_bp: "<= 120"
+        - diastolic_bp: "<= 80"
+
+  # ------------------ MODERATE ------------------
+  - name: Moderate Hypertension
+    severity: moderate
+    description: "Hypertension on ≥2 drugs but no heart, kidney, or brain damage."
+    conditions:
+      all:
+        - num_drugs: ">= 2"
+        - complications: "none"

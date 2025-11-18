@@ -1,0 +1,19 @@
+category_name: Autoimmune Disorders
+description: Rule-based severity classification for autoimmune diseases.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: moderate
+    description: Default classification for autoimmune disease.
+
+rules:
+
+  # ------------------ MODERATE ------------------
+  - name: Stable Autoimmune Disease
+    severity: moderate
+    description: "Stable autoimmune condition such as rheumatoid arthritis or lupus controlled with regular medicines."
+    conditions:
+      any:
+        - autoimmune_disease: ["rheumatoid_arthritis", "lupus", "sle"]
+        - stable_on_medication: true

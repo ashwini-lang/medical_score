@@ -1,0 +1,30 @@
+category_name: Neurological and Psychiatric Conditions
+description: Rule-based severity classification for neurological and psychiatric disorders.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: severe
+    description: Default classification for neurological or psychiatric condition.
+
+rules:
+
+  # ------------------ SEVERE ------------------
+  - name: Post-Traumatic Neurological Complications
+    severity: severe
+    description: "Head trauma with intracranial bleed, LOC, seizures, memory loss, or persistent neurological deficits."
+    conditions:
+      any:
+        - head_trauma: true
+        - intracranial_hemorrhage: true
+        - loss_of_consciousness: true
+        - neuro_deficit: ["memory_loss", "balance_issue", "persistent_deficit"]
+        - post_trauma_complications: true
+
+  - name: Severe Psychiatric Illness
+    severity: severe
+    description: "Severe psychiatric conditions such as schizophrenia, severe depression, or bipolar disorder with major life impact."
+    conditions:
+      any:
+        - psychiatric_condition: ["schizophrenia", "severe_depression", "bipolar_disorder"]
+        - psychiatric_severity: "severe"

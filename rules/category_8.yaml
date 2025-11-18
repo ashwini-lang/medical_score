@@ -1,0 +1,64 @@
+category_name: Respiratory Conditions
+description: Rule-based severity classification for asthma, COPD, and venous/respiratory conditions.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: mild
+    description: Default classification for respiratory problem.
+
+rules:
+
+  # ------------------ SEVERE ------------------
+  - name: Severe COPD or Respiratory Failure
+    severity: severe
+    description: "Severe COPD or respiratory failure requiring home oxygen or frequent hospital admissions."
+    conditions:
+      any:
+        - copd: "severe"
+        - respiratory_failure: true
+        - home_oxygen: true
+        - hospital_admissions: "frequent"
+
+  - name: Deep Vein Thrombosis (DVT)
+    severity: severe
+    description: "DVT with high risk of pulmonary embolism, requiring anticoagulation."
+    conditions:
+      any:
+        - dvt: true
+        - venous_thrombosis: true
+
+  - name: Severe Varicose Veins
+    severity: severe
+    description: "Varicose veins with venous insufficiency or ulceration risk; considered high severity."
+    conditions:
+      any:
+        - varicose_veins: "severe"
+        - venous_insufficiency: true
+
+  # ------------------ MODERATE ------------------
+  - name: Persistent Asthma (Daily Controller Therapy)
+    severity: moderate
+    description: "Persistent asthma requiring daily inhalers to control symptoms."
+    conditions:
+      all:
+        - asthma: true
+        - controller_inhaler_daily: true
+
+  - name: Moderate Stable COPD
+    severity: moderate
+    description: "Moderate COPD with cough or shortness of breath but stable on treatment."
+    conditions:
+      all:
+        - copd: "moderate"
+        - stable_on_treatment: true
+
+  # ------------------ MILD ------------------
+  - name: Mild Asthma
+    severity: mild
+    description: "Mild asthma with occasional symptoms and no hospital visits."
+    conditions:
+      all:
+        - asthma: true
+        - symptoms: "occasional"
+        - hospital_visits: "none"

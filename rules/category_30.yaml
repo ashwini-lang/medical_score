@@ -1,0 +1,20 @@
+category_name: PCOS / Irregular Menstruation
+description: Rule-based severity classification for hormonal imbalance and menstrual irregularities without complications.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: mild
+    description: Default classification for PCOS or irregular menstruation without complications.
+
+rules:
+
+  # ------------------ MILD ------------------
+  - name: PCOS or Irregular Menstruation (No Complications)
+    severity: mild
+    description: "Hormonal imbalance such as PCOS or irregular periods without serious complications."
+    conditions:
+      any:
+        - pcos: true
+        - irregular_menstruation: true
+        - complications: "none"

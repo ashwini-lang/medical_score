@@ -1,0 +1,40 @@
+category_name: Type 2 Diabetes
+description: Rule-based severity classification for Type 2 Diabetes.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: mild
+    description: Default classification for Type 2 Diabetes.
+
+rules:
+
+  # ------------------ MILD ------------------
+  - name: Mild Type 2 Diabetes
+    severity: mild
+    description: "Controlled on single oral drug with HbA1c < 7% and GRBS < 140 mg/dl. No complications."
+    conditions:
+      all:
+        - num_drugs: "<= 1"
+        - hba1c: "< 7"
+        - grbs: "< 140"
+        - complications: "none"
+
+  # ------------------ MODERATE ------------------
+  - name: Moderate Type 2 Diabetes
+    severity: moderate
+    description: "Requires ≥2 drugs or early complications with HbA1c > 7%."
+    conditions:
+      any:
+        - num_drugs: ">= 2"
+        - hba1c: ">= 7"
+        - complications: "early"
+
+  # ------------------ SEVERE ------------------
+  - name: Severe Type 2 Diabetes
+    severity: severe
+    description: "Uncontrolled diabetes with HbA1c > 8%, DKA, kidney failure, or serious infections."
+    conditions:
+      any:
+        - hba1c: ">= 8"
+        - complications: ["dka", "kidney_failure", "serious_infection"]

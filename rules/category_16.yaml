@@ -1,0 +1,30 @@
+category_name: Cancer and Tumor-Related Conditions
+description: Rule-based severity classification for cancer, tumors, and benign growths.
+
+options:
+  stop_on_first_match: true
+  fallback:
+    severity: mild
+    description: Default classification for benign or non-dangerous tumor-related issues.
+
+rules:
+
+  # ------------------ SEVERE ------------------
+  - name: Active or Metastatic Cancer
+    severity: severe
+    description: "Active cancer, metastatic spread, or patient currently receiving chemotherapy or radiotherapy."
+    conditions:
+      any:
+        - cancer_active: true
+        - metastatic_cancer: true
+        - chemotherapy: true
+        - radiotherapy: true
+
+  # ------------------ MILD ------------------
+  - name: Benign Cysts or Fibroids
+    severity: mild
+    description: "Benign cysts or fibroids such as uterine or breast growths that are not dangerous."
+    conditions:
+      any:
+        - benign_cyst: true
+        - fibroid: true
